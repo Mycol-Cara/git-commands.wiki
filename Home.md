@@ -2,6 +2,14 @@
 
 This is just demonstration. Please see the readMe.md file.
 
+## Markdown Help and Cheat Sheet
+
+- [Markdown Guide] (https://www.markdownguide.org)
+- [Markdown Cheat Sheet] (https://github.com/Mycol-Cara/markdown-here/wiki/Markdown-CheatSheet)
+- [Markdown - from the 'inventor'] (https://daringfireball.net/project/markdown/)
+
+- Ady's Version of this wiki is at [https://github.com/Mycol-Cara/git-commands/wiki] (https://github.com/Mycol-Cara/git-commands/wiki)
+
 # Sample MarkDown 
 
 ## HEading 2
